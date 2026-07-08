@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <header>
+            <a class="logo" href="#"><img src="imgs/logo.png" alt=""></a>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </header>
+
+        <section>
+            <div class="title">
+                <h2>iPhone 13 pro max</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quidem, consequatur!</p>
+                <a class="btn" href="#">All Product</a>
+            </div>
+            <div class="main">
+                <img id="mainImg" src="imgs/0.png" alt="">
+            </div>
+        </section>
+
+        <footer>
+            <div class="icons">
+                <img onclick="changePhone(this.src); changeColor('#000000');" src="imgs/0.png" alt="">
+                <img onclick="changePhone(this.src); changeColor('#247ec8');" src="imgs/1.png" alt="">
+                <img onclick="changePhone(this.src); changeColor('#1e1e1e');" src="imgs/2.png" alt="">
+                <img onclick="changePhone(this.src); changeColor('#c79b53');" src="imgs/3.png" alt="">
+                <img onclick="changePhone(this.src); changeColor('#c82525');" src="imgs/4.png" alt="">
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
